@@ -4,7 +4,7 @@ This will detail each part of the [config.yml](https://github.com/Echological/Li
 
 The very first section of the config details the configuration for configuring how much health to give players when they get a kill or die, and to configure bounds for the Health
 
-## multiplier
+## `multiplier`
 
 Multiplier section configures the amount of lives that players will gain or lose respectively 
 
@@ -108,7 +108,7 @@ This section of the configuration details the configuration for when a player ru
 
 Being out of lives is when you fall below the `lower-limit` from the `Health` section
 
-### message
+## `message`
 
 The `message` section configures the message that will be sent to the player when they run out of lives
 
@@ -118,7 +118,7 @@ It has two parts, `enabled` and `value`:
 
 `value` - a text value of what the message to send should be
 
-## command
+## `command`
 
 The `command` section configures the commands that will be sent to the console when a player runs out of lives
 
@@ -165,7 +165,7 @@ This section has 6 different properties/sections inside of it:
 
 *Warning: using `auto-version` will erase your comments in the file, if you need to you can reference the default file [here](https://github.com/Echological/Lifesteal-MH/blob/main/src/main/resources/config.yml)*
 
-## item
+## `item`
 
 The `item` section determines the configuration for the item that will be crafted
 
@@ -173,7 +173,7 @@ This section uses the builtin parser for items, which means you are required to 
 
 To learn more about the ways to configure this section, please reference [spigot's docs](https://www.spigotmc.org/wiki/itemstack-serialization/)
 
-## shape
+## `shape`
 
 The `shape` value will configure the layout of the items configured in the `ingredients` section
 
@@ -194,7 +194,7 @@ Each line of the `shape` value must have 3 characters, one for each of the slots
 
 Each of the characters in the `shape` value will correspond to the property name of the item you want in the `ingredients` section, which I will talk about now
 
-## ingredients
+## `ingredients`
 
 The `ingredients` section is a section of sections, **not a list**, that will configure your items for the crafting recipe
 
