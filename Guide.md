@@ -1,16 +1,14 @@
-# Guide
-
 This will detail each part of the [config.yml](https://github.com/Echological/Lifesteal-MH/blob/main/src/main/resources/config.yml) used for configuration of the plugin
 
-## Health
+# Health
 
 The very first section of the config details the configuration for configuring how much health to give players when they get a kill or die, and to configure bounds for the Health
 
-### multiplier
+## multiplier
 
 Multiplier section configures the amount of lives that players will gain or lose respectively 
 
-#### `gain` & `loss`
+### `gain` & `loss`
 
 These sections have 2 parts, `enabled` and `value`:
 
@@ -22,7 +20,7 @@ This value will be the number of HP that the player will gain or lose when they 
 
 *Note: HP is not the same as hearts, 2 HP = 1 heart, when you have 10 hearts, you have 20 HP*
 
-### `upper-limit` & `lower-limit`
+## `upper-limit` & `lower-limit`
 
 These two sections dictate the upper and lower bounds respectively for the maximum/minimum HP of the player
 
@@ -36,11 +34,11 @@ For `upper-limit`, if the player's HP is already at the value when gaining heart
 
 For `lower-limit`, if the player's HP is at the value when losing hearts, then they will be out of hearts, which you can configure actions for later
 
-## Kills
+# Kills
 
 This section of the configuration details the configuration for kill-based items of the config, like the mesages to send
 
-### `pvp` & `other`
+## `pvp` & `other`
 
 These two sections designate kill sections for players and other deaths respectively,
 
@@ -56,7 +54,7 @@ Both of the sections have `enabled`, `victim`, and `death-message` properties
 
 The `pvp` section also has an `attacker` section
 
-### `attacker`
+## `attacker`
 
 *This section is only in the `pvp` section*
 
@@ -74,7 +72,7 @@ Placeholders:
   `%victim-lives%` - the lives of the victim
   `%attacker-lives%` - the lives of the attacker
 
-#### `victim`
+### `victim`
 
 The `victim` section within both `pvp` and `other` designates the message configuration for the message sent to the victim player
 
@@ -90,7 +88,7 @@ Placeholders:
   `%victim-lives%` - the lives of the victim
   `%attacker-lives%` - the lives of the attacker
 
-#### `death-message`
+### `death-message`
 
 The `death-message` section within both `pvp` and `other` configures the death message sent by Minecraft when you die, this has two parts aswell, `enabled` and `value`
 
@@ -104,7 +102,7 @@ Placeholders:
   `%victim-lives%` - the lives of the victim
   `%attacker-lives%` - the lives of the attacker
   
-## Out-Of-Lives
+# Out-Of-Lives
 
 This section of the configuration details the configuration for when a player runs out of lives
 
@@ -120,7 +118,7 @@ It has two parts, `enabled` and `value`:
 
 `value` - a text value of what the message to send should be
 
-### command
+## command
 
 The `command` section configures the commands that will be sent to the console when a player runs out of lives
 
@@ -147,11 +145,11 @@ Either of those formats work, just make sure to change the values of the texts t
 Placeholders:
   `%player%` - the name of the player
   
-### `force-spectator`
+## `force-spectator`
 
 `force-spectator` is a `true`/`false` value in the `Out-Of-Lives` that controls if you wish to automatically set the player to the `spectator` gamemode when they run out of lives
 
-## Crafting
+# Crafting
 
 This section configures everything to do with crafting, it is quite complicated so make sure to read carefully!
 
@@ -167,7 +165,7 @@ This section has 6 different properties/sections inside of it:
 
 *Warning: using `auto-version` will erase your comments in the file, if you need to you can reference the default file [here](https://github.com/Echological/Lifesteal-MH/blob/main/src/main/resources/config.yml)*
 
-### item
+## item
 
 The `item` section determines the configuration for the item that will be crafted
 
@@ -175,7 +173,7 @@ This section uses the builtin parser for items, which means you are required to 
 
 To learn more about the ways to configure this section, please reference [spigot's docs](https://www.spigotmc.org/wiki/itemstack-serialization/)
 
-### shape
+## shape
 
 The `shape` value will configure the layout of the items configured in the `ingredients` section
 
@@ -196,7 +194,7 @@ Each line of the `shape` value must have 3 characters, one for each of the slots
 
 Each of the characters in the `shape` value will correspond to the property name of the item you want in the `ingredients` section, which I will talk about now
 
-### ingredients
+## ingredients
 
 The `ingredients` section is a section of sections, **not a list**, that will configure your items for the crafting recipe
 
