@@ -54,7 +54,7 @@ Both of the sections have `enabled`, `victim`, and `death-message` properties
 
 The `pvp` section also has an `attacker` section
 
-## `attacker`
+### `attacker`
 
 *This section is only in the `pvp` section*
 
