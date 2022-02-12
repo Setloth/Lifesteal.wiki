@@ -32,7 +32,7 @@ These sections both have 2 parts, `enabled` and `value`:
 
 For `upper-limit`, if the player's HP is already at the value when gaining hearts, and `enabled` is `true`, then no hearts will be applied
 
-For `lower-limit`, if the player's HP is at the value when losing hearts, then they will be out of hearts, which you can configure actions for later
+For `lower-limit`, if the player's HP is at the value when losing hearts, then they will be out of hearts, which you can configure actions for later (see <#Out-Of-Lives>)
 
 # Kills
 
