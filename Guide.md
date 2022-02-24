@@ -228,6 +228,15 @@ For property names, I recommend that you use letters of the english alphabet: A,
 
 Once you have made your ingredients section, then make sure to update your `shape` section using those property names
 
+## `auto-version`
+
+`auto-version` is a `true`/`false` value that defines if the plugin should automatically format any items (like those in the ingredients or the result item) with the current version of the config for Minecraft's materials. 
+
+Enabling this will override the config.yml file each time the plugin starts with an updated version including the version numbers for the items
+
+> Note: This will remove any comments in the file, if you need to see the comments, check out the [default file](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml)
+
+
 ---
 
 And that is all for the configuration of the config file
