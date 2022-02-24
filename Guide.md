@@ -1,14 +1,14 @@
 This will detail each part of the [config.yml](https://github.com/Echological/Lifesteal-MH/blob/main/src/main/resources/config.yml) used for configuration of the plugin
 
-# Health
+# [Health](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L24)
 
 The very first section of the config details the configuration for configuring how much health to give players when they get a kill or die, and to configure bounds for the Health
 
-## `multiplier`
+## [`multiplier`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L28)
 
 Multiplier section configures the amount of lives that players will gain or lose respectively 
 
-### `gain` & `loss`
+### [`gain`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L29) & [`loss`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L36)
 
 These sections have 2 parts, `enabled` and `value`:
 
@@ -20,7 +20,7 @@ This value will be the number of HP that the player will gain or lose when they 
 
 *Note: HP is not the same as hearts, 2 HP = 1 heart, when you have 10 hearts, you have 20 HP*
 
-## `upper-limit` & `lower-limit`
+## [`upper-limit`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L47) & [`lower-limit`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L47)
 
 These two sections dictate the upper and lower bounds respectively for the maximum/minimum HP of the player
 
@@ -34,11 +34,11 @@ For `upper-limit`, if the player's HP is already at the value when gaining heart
 
 For `lower-limit`, if the player's HP is at the value when losing hearts, then they will be out of hearts, which you can configure actions for later (see [Out Of Lives](#out-of-lives))
 
-# Kills
+# [Kills](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L65)
 
 This section of the configuration details the configuration for kill-based items of the config, like the mesages to send
 
-## `pvp` & `other`
+## [`pvp`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L69) & [`other`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L100)
 
 These two sections designate kill sections for players and other deaths respectively,
 
@@ -54,7 +54,7 @@ Both of the sections have `enabled`, `victim`, and `death-message` properties
 
 The `pvp` section also has an `attacker` section
 
-### `attacker`
+### [`attacker`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L87)
 
 *This section is only in the `pvp` section*
 
@@ -72,7 +72,7 @@ Placeholders:
   `%victim-lives%` - the lives of the victim
   `%attacker-lives%` - the lives of the attacker
 
-### `victim`
+### [`victim`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L109)
 
 The `victim` section within both `pvp` and `other` designates the message configuration for the message sent to the victim player
 
@@ -88,7 +88,7 @@ Placeholders:
   `%victim-lives%` - the lives of the victim
   `%attacker-lives%` - the lives of the attacker
 
-### `death-message`
+### [`death-message`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L116)
 
 The `death-message` section within both `pvp` and `other` configures the death message sent by Minecraft when you die, this has two parts aswell, `enabled` and `value`
 
@@ -102,13 +102,13 @@ Placeholders:
   `%victim-lives%` - the lives of the victim
   `%attacker-lives%` - the lives of the attacker
   
-# Out-Of-Lives
+# [Out-Of-Lives](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L124)
 
 This section of the configuration details the configuration for when a player runs out of lives
 
 Being out of lives is when you fall below the `lower-limit` from the `Health` section
 
-## `message`
+## [`message`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L128)
 
 The `message` section configures the message that will be sent to the player when they run out of lives
 
@@ -118,7 +118,7 @@ It has two parts, `enabled` and `value`:
 
 `value` - a text value of what the message to send should be
 
-## `command`
+## [`command`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L134)
 
 The `command` section configures the commands that will be sent to the console when a player runs out of lives
 
@@ -145,11 +145,11 @@ Either of those formats work, just make sure to change the values of the texts t
 Placeholders:
   `%player%` - the name of the player
   
-## `force-spectator`
+## [`force-spectator`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L140)
 
 `force-spectator` is a `true`/`false` value in the `Out-Of-Lives` that controls if you wish to automatically set the player to the `spectator` gamemode when they run out of lives
 
-# Crafting
+# [Crafting](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L144)
 
 This section configures everything to do with crafting, it is quite complicated so make sure to read carefully!
 
@@ -159,13 +159,13 @@ This section has 6 different properties/sections inside of it:
 
 `enabled` - a `true`/`false` value that determines if the entire crafting section should be used or not, setting this to `false` will not register your crafting or allow your items to works, setting this to `true` will allow crafting to be enabled after a reload (`/lifesteal reload` or a server restart)
 
-`lives` - a number value that determines the amount of lives each crafted heart will give to a player using it
+[`lives`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L149) - a number value that determines the amount of lives each crafted heart will give to a player using it
 
-`auto-version` - a `true`/`false` value that will automatically save and update your file when reloaded to use the latest version of items for your server
+[`auto-version`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L206) - a `true`/`false` value that will automatically save and update your file when reloaded to use the latest version of items for your server
 
-*Warning: using `auto-version` will erase your comments in the file, if you need to you can reference the default file [here](https://github.com/Echological/Lifesteal-MH/blob/main/src/main/resources/config.yml)*
+> Warning: using `auto-version` will erase your comments in the file, if you need to you can reference the default file [here](https://github.com/Echological/Lifesteal-MH/blob/main/src/main/resources/config.yml)
 
-## `item`
+## [`item`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L153)
 
 The `item` section determines the configuration for the item that will be crafted
 
@@ -173,7 +173,7 @@ This section uses the builtin parser for items, which means you are required to 
 
 To learn more about the ways to configure this section, please reference [spigot's docs](https://www.spigotmc.org/wiki/itemstack-serialization/)
 
-## `shape`
+## [`shape`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L167)
 
 The `shape` value will configure the layout of the items configured in the `ingredients` section
 
@@ -194,7 +194,7 @@ Each line of the `shape` value must have 3 characters, one for each of the slots
 
 Each of the characters in the `shape` value will correspond to the property name of the item you want in the `ingredients` section, which I will talk about now
 
-## `ingredients`
+## [`ingredients`](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L206)
 
 The `ingredients` section is a section of sections, **not a list**, that will configure your items for the crafting recipe
 
@@ -227,15 +227,6 @@ You can create as many sections as you wish in the `ingredients` section and you
 For property names, I recommend that you use letters of the english alphabet: A,B,C,D,E,F...
 
 Once you have made your ingredients section, then make sure to update your `shape` section using those property names
-
-## `auto-version`
-
-`auto-version` is a `true`/`false` value that defines if the plugin should automatically format any items (like those in the ingredients or the result item) with the current version of the config for Minecraft's materials. 
-
-Enabling this will override the config.yml file each time the plugin starts with an updated version including the version numbers for the items
-
-> Note: This will remove any comments in the file, if you need to see the comments, check out the [default file](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml)
-
 
 ---
 
