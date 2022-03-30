@@ -6,4 +6,4 @@ Lifesteal is a [Minehut Product](https://www.echology.page/socials/lifesteal) th
 
 ## Configuration
 
-For help with configuring the plugin, please visit the [Guide](https://github.com/Echological/Lifesteal-MH/wiki/Guide)
+For help with configuring the plugin, please visit the [Guide](https://github.com/Echological/Lifesteal/wiki/Guide)
