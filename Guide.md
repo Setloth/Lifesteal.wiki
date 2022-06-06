@@ -1,5 +1,9 @@
 This will detail each part of the [config.yml](https://github.com/Echological/Lifesteal-MH/blob/main/src/main/resources/config.yml) used for configuration of the plugin
 
+# Configuring The Plugin
+Follow the steps below
+![image](https://user-images.githubusercontent.com/44213317/172267238-8de96d02-05cd-45c0-8065-fc81f62a7212.png)
+
 # [Health](https://github.com/Echological/Lifesteal/blob/main/src/main/resources/config.yml#L24)
 
 The very first section of the config details the configuration for configuring how much health to give players when they get a kill or die, and to configure bounds for the Health
